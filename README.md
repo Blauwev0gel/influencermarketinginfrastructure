@@ -1,12 +1,3 @@
-# Influencer Marketing Infrastructure (IMI)
+# IMI
 
-The business behind influence. English-language independent trade publication for influencer marketing professionals.
-
-## Product scope
-Daily Brief (curated links with original commentary), Opinion and Analysis. Single-author CMS, persistent storage, public server-rendered pages, article search, RSS and sitemap. Preserve the approved editorial design: warm white, black, muted red, centered serif masthead, lead story and daily reading column. No Ghost dependency.
-
-## Development
-Python 3.12 and SQLite. Docker deployment on a separate service before any change to existing production DNS. Never commit credentials or databases. Demo content must be clearly labelled and excluded from production.
-
-## Release gate
-A working publishing flow, visual QA, secure authentication, persistent volumes, backups, image handling and production security review are required before launch. The existing CheckContent domain must remain unchanged until explicitly approved.
+Independent influencer marketing trade publication. Custom Flask/SQLite CMS. Run locally: install requirements, set IMI_PASSWORD, IMI_SECRET and IMI_SECURE=0, then python app.py. Production staging: copy .env.example to .env, set strong secrets and canonical URL, docker compose up -d --build. Do not expose before security review, backups and authentication rate limiting. No DNS changes included. Image upload, rich text, newsletter, visual parity and comprehensive tests remain pending.

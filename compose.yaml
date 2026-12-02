@@ -1,0 +1,11 @@
+services:
+  imi:
+    build: .
+    ports:
+      - "127.0.0.1:8082:8000"
+    env_file: .env
+    volumes:
+      - imi-data:/data
+    restart: unless-stopped
+volumes:
+  imi-data:
